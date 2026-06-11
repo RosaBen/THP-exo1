@@ -1,0 +1,263 @@
+*,
+*::after,
+*::before {
+  margin: 0;
+  padding: 0;
+  font-family: "Roboto", sans-serif;
+  box-sizing: border-box;
+}
+
+:root {
+  --span-three: #00e;
+  --span-four: #551a8b;
+  --span-five: #444;
+  --background: #fff;
+}
+
+/* toggles */
+
+.toggle-light {
+  --span-one: #730000;
+  --main-font: #454545;
+  --span-two: #c0392b;
+  --link-visited: #941352;
+  --background: #fff;
+  --btn-contrast: #f0f0f0;
+  --btn-text-light: #000;
+  --blockquote-quote: #666;
+  --blockquote-text: #456;
+}
+
+.toggle-dark {
+  --span-one: #b00000;
+  --span-two: #d24637;
+  --link-visited: #ca1a70;
+  --main-font: #d9d9d9;
+  --background: #000;
+  --btn-contrast: #000;
+  --btn-dark: #000;
+  --btn-text-dark: #fff;
+  --blockquote-quote: #b8b8b8;
+  --blockquote-text: #d3c9be;
+  --btn-text-light: #fff;
+}
+
+.toggle-contrast-light {
+  --main-font: #050505;
+  --span-one: #4d0000;
+  --span-two: #800;
+  --link-visited: #7d013e;
+}
+
+.toggle-contrast-dark {
+  --span-one: #ff0d0d;
+  --span-two: #c0392b;
+  --link-visited: #e9579e;
+  --main-font: #fff;
+}
+
+body {
+  background-color: darkgrey;
+}
+
+.container {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  background-color: var(--background);
+  padding: 2rem;
+  color: var(--main-font);
+}
+
+/* layouts */
+
+header {
+  position: relative;
+}
+
+.header-toggle-btns {
+  display: flex;
+  flex-direction: column;
+  width: 200px;
+  gap: 0.5rem;
+  align-items: flex-end;
+  position: absolute;
+  right: 0;
+  top: -4rem;
+}
+
+.header-text {
+  margin-top: 4rem;
+}
+
+ul,
+blockquote {
+  padding-left: 3rem;
+}
+
+h1,
+h2,
+h3,
+h4,
+ul,
+p,
+section,
+ol {
+  margin: 1rem 0;
+}
+
+ol {
+  padding-left: 2rem;
+}
+
+.contrast-one::before {
+  content: "";
+  display: inline-block;
+  width: 1rem;
+  height: 1rem;
+  background-color: var(--span-five);
+}
+
+.contrast-two::before {
+  content: "";
+  display: inline-block;
+  width: 1rem;
+  height: 1rem;
+  background-color: var(--main-font);
+}
+
+.text-with-picture {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+}
+
+/* Typos */
+
+button {
+  border: none;
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.2rem;
+  cursor: pointer;
+}
+
+.btn-contrast {
+  background-color: var(--btn-contrast);
+  color: var(--btn-text-light);
+}
+
+.btn-theme {
+  background-color: var(--btn-dark);
+  color: var(--btn-text-dark);
+}
+
+p,
+blockquote {
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.motherfucking {
+  color: var(--span-one);
+}
+
+.span-two {
+  color: var(--span-two);
+  font-weight: 500;
+  text-decoration: underline;
+}
+
+a {
+  color: var(--main-font);
+  font-weight: 600;
+}
+
+a:visited {
+  color: var(--link-visited);
+}
+
+small {
+  font-size: 0.5rem;
+}
+
+.color-blue {
+  color: var(--span-three);
+}
+
+.color-violet {
+  color: var(--span-four);
+}
+
+figcaption {
+  font-size: 0.8rem;
+}
+
+blockquote {
+  color: var(--blockquote-text);
+}
+
+blockquote::before {
+  content: open-quote;
+  font-family:
+    Times New Roman,
+    Times,
+    Arial;
+  color: var(--blockquote-quote);
+  font-size: 2rem;
+  font-weight: 600;
+  margin-top: 0;
+  margin-right: 1rem;
+  width: 1.2rem;
+}
+
+cite {
+  font-size: 0.8rem;
+  margin-left: 2rem;
+  font-style: oblique;
+}
+
+li::marker {
+  font-size: 1.3rem;
+}
+/* images */
+
+.icon {
+  width: 1rem;
+}
+
+.picture {
+  width: 330px;
+}
+
+.kopimi {
+  width: 2.5rem;
+  display: block;
+  margin: 0 auto;
+}
+
+/* animation */
+
+.colors-animation {
+  font-weight: 700;
+  animation-name: myAnimation;
+  animation-duration: 2s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes myAnimation {
+  0% {
+    color: red;
+  }
+  25% {
+    color: yellow;
+  }
+  50% {
+    color: blue;
+  }
+  100% {
+    color: green;
+  }
+}

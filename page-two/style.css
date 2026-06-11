@@ -1,0 +1,51 @@
+*,
+*::after,
+*::before {
+  margin: 0;
+  padding: 0;
+  font-family: "Roboto", sans-serif;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: darkgrey;
+}
+
+.container {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  background-color: white;
+  padding: 2rem;
+}
+
+/* layouts */
+
+/* Typos */
+
+h1,
+h2,
+h3,
+h4,
+ul,
+p,
+hr,
+main,
+footer {
+  margin: 1rem 0;
+}
+
+p,
+blockquote {
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+span {
+  font-size: 1.15rem;
+}
+
+ul,
+blockquote {
+  padding-left: 3rem;
+}
